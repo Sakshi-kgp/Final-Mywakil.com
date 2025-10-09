@@ -3,7 +3,7 @@ import { useState } from 'react'
 import axios from 'axios'
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css'; // Also required!
-
+import { useNavigate } from 'react-router-dom';
 import { backendUrl } from '../App'
 function Login({setToken}) {
   const [currentState,setCurrentState]=useState("Login")
@@ -11,7 +11,7 @@ function Login({setToken}) {
   const [name,setName]=useState("")
   const [email,setEmail]=useState("")
   const [password,setPassword]=useState("")
-
+const navigate = useNavigate(); 
   //
   const [showPassword, setShowPassword] = useState(false);
 //
@@ -23,6 +23,7 @@ function Login({setToken}) {
   if(response.data.success){
  setToken(response.data.token)
    toast.success(response.data.message)
+    navigate('/');
   }else{
  toast.error(response.data.message)
   }
@@ -32,6 +33,7 @@ const response=await axios.post(backendUrl +'/api/user/login',{email,password})
 if(response.data.success){
  setToken(response.data.token)
    toast.success(response.data.message)
+    navigate('/');
   } else{
  toast.error(response.data.message)
   }
@@ -75,7 +77,7 @@ toast.error(error.message)
 </div>
 
   <div className='flex justify-between text-sm text-blue-600'> 
-    <p className='cursor-pointer hover:underline'>Forget password</p>
+    {/* <p className='cursor-pointer hover:underline'>Forget password</p> */}
     {
       currentState==="Login"?(
         <p className='cursor-pointer hover:underline' onClick={()=>setCurrentState("Sign Up")}>Create account</p>

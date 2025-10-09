@@ -19,7 +19,7 @@ const Navbar = () => {
           <div className="flex items-center">
             <div className="flex-shrink-0 flex items-center">
               <span className="text-2xl font-bold text-gray-800">
-                Wakil<span className="text-blue-600">.com</span>
+               My Wakil<span className="text-blue-600">.com</span>
               </span>
             </div>
           </div>
@@ -35,13 +35,18 @@ const Navbar = () => {
               <Link to="/about"
                 className="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-300 hover:bg-blue-50"
               >
-                About
+                About us
+            </Link>
+              <Link to="/consultation"
+                className="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-300 hover:bg-blue-50"
+              >
+                Urgent consultatin
             </Link>
               <a
                 href="#lawyer"
                 className="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-300 hover:bg-blue-50"
               >
-                Add Lawyer
+                I'm a Lawyer
               </a>
             </div>
           </div>
@@ -54,12 +59,7 @@ const Navbar = () => {
             >
               Login
           </Link>
-          <Link to="/signup"
-             
-              className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md text-sm font-medium transition duration-300 shadow-md hover:shadow-lg"
-            >
-              Sign Up
-           </Link>
+        
           </div>
 
           {/* Mobile Toggle */}
@@ -90,23 +90,29 @@ const Navbar = () => {
       {mobileMenuOpen && (
         <div className="md:hidden bg-white border-t border-gray-200">
           <div className="px-2 pt-2 pb-3 space-y-1">
-            <a
-              href="#home"
+            <Link
+            to='/'
               className="text-gray-700 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium hover:bg-blue-50"
             >
               Home
-            </a>
-            <a
-              href="#about"
+            </Link>
+            <Link to='/about'
+             
               className="text-gray-700 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium hover:bg-blue-50"
             >
-              About
-            </a>
+              About us
+            </Link>
+             <Link to='/consultation'
+             
+              className="text-gray-700 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium hover:bg-blue-50"
+            >
+              Urgent consultation
+            </Link>
             <a
               href="#lawyer"
               className="text-gray-700 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium hover:bg-blue-50"
             >
-              Find a Lawyer
+              I'm a Lawyer
             </a>
             <div className="pt-4 pb-3 border-t border-gray-200">
               <div className="flex items-center px-3 space-x-3">
@@ -115,11 +121,7 @@ const Navbar = () => {
                 >
                   Login
                 </Link>
-               <Link to="/signup"
-                  className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md text-sm font-medium transition duration-300 w-full"
-                >
-                  Sign Up
-                </Link>
+               
               </div>
             </div>
           </div>
