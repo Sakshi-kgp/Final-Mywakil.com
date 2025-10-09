@@ -42,12 +42,12 @@ const Navbar = () => {
               >
                 Urgent consultatin
             </Link>
-              <a
-                href="#lawyer"
+              <Link
+                to='/iamlawyer'
                 className="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-300 hover:bg-blue-50"
               >
                 I'm a Lawyer
-              </a>
+              </Link>
             </div>
           </div>
 
@@ -108,12 +108,12 @@ const Navbar = () => {
             >
               Urgent consultation
             </Link>
-            <a
+            <Link to='/iamlawyer'
               href="#lawyer"
               className="text-gray-700 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium hover:bg-blue-50"
             >
               I'm a Lawyer
-            </a>
+            </Link>
             <div className="pt-4 pb-3 border-t border-gray-200">
               <div className="flex items-center px-3 space-x-3">
                 <Link to="/login"

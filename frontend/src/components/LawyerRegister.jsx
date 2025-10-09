@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-
+//lawyer directory
 export default function LawyerRegister({ addLawyer }) {
   const [name, setName] = useState('');
   const [specialization, setSpecialization] = useState('');

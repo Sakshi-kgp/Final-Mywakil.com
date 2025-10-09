@@ -37,11 +37,11 @@
 
 import React from 'react';
 import Box1 from './box/Box1';
-
+import { Link } from 'react-router-dom';
 function Home() {
   return (
     <>
-      <div className="p-3 sm:p-4 md:p-6 lg:p-8 xl:p-10 flex flex-col bg-gradient-to-br from-[#080c13] to-[#0f172a] min-h-screen">
+      <div className="p-3 sm:p-4 md:p-6 lg:p-8 xl:p-10 flex flex-col bg-gradient-to-br from-[#080c13] to-[#0f172a]">
         {/* Hero Section */}
         <div className="mb-4 sm:mb-6 md:mb-8 lg:mb-10 text-center sm:text-left">
           <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl font-bold md:font-black text-[#FFFAFA] leading-tight tracking-wide max-w-none sm:max-w-2xl md:max-w-4xl lg:max-w-5xl xl:max-w-6xl mx-auto sm:mx-0">
@@ -53,20 +53,20 @@ function Home() {
         {/* Pricing Banner */}
         <div className="mb-4 sm:mb-6 md:mb-8 flex justify-center sm:justify-start">
           <p className="text-base sm:text-lg md:text-xl lg:text-2xl xl:text-3xl 2xl:text-4xl font-semibold bg-gradient-to-r from-[#B8D2FC] to-[#93C5FD] text-[#1E293B] inline-block rounded-xl sm:rounded-2xl py-2 sm:py-3 md:py-4 px-3 sm:px-4 md:px-6 lg:px-8 shadow-lg border border-[#60A5FA]/20 text-center">
-            First urgent consultation at just ₹ 99/-
+           <Link to='/consultation'> First urgent consultation at just ₹ 99/-</Link>
           </p>
         </div>
 
         {/* Feature Tags */}
         <div className="mb-6 sm:mb-8 md:mb-10">
-          <div className="flex flex-col sm:flex-row justify-center sm:justify-start lg:justify-center gap-2 sm:gap-3 md:gap-4 lg:gap-6 items-center">
-            <p className="py-2 sm:py-3 md:py-4 px-4 sm:px-5 md:px-6 lg:px-8 text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl 2xl:text-3xl text-[#1E293B] bg-gradient-to-r from-[#B8D2FC] to-[#93C5FD] rounded-lg sm:rounded-xl md:rounded-2xl w-full sm:w-fit h-fit shadow-md border border-[#60A5FA]/30 font-semibold transform transition-transform hover:scale-105 text-center">
+          <div className="flex  sm:flex-row justify-center sm:justify-start lg:justify-center gap-2 sm:gap-3 md:gap-4 lg:gap-6 items-center">
+            <p className="w-fit py-2 sm:py-3 md:py-4 px-4 sm:px-5 md:px-6 lg:px-8 text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl 2xl:text-3xl text-[#1E293B] bg-gradient-to-r from-[#B8D2FC] to-[#93C5FD] rounded-lg sm:rounded-xl md:rounded-2xl  sm:w-fit h-fit shadow-md border border-[#60A5FA]/30 font-semibold transform transition-transform hover:scale-105 text-center">
               Affordable
             </p>
-            <p className="py-2 sm:py-3 md:py-4 px-4 sm:px-5 md:px-6 lg:px-8 text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl 2xl:text-3xl text-[#1E293B] bg-gradient-to-r from-[#B8D2FC] to-[#93C5FD] rounded-lg sm:rounded-xl md:rounded-2xl w-full sm:w-fit h-fit shadow-md border border-[#60A5FA]/30 font-semibold transform transition-transform hover:scale-105 text-center">
+            <p className="w-fit py-2 sm:py-3 md:py-4 px-4 sm:px-5 md:px-6 lg:px-8 text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl 2xl:text-3xl text-[#1E293B] bg-gradient-to-r from-[#B8D2FC] to-[#93C5FD] rounded-lg sm:rounded-xl md:rounded-2xl  sm:w-fit h-fit shadow-md border border-[#60A5FA]/30 font-semibold transform transition-transform hover:scale-105 text-center">
               Trusted
             </p>
-            <p className="py-2 sm:py-3 md:py-4 px-4 sm:px-5 md:px-6 lg:px-8 text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl 2xl:text-3xl text-[#1E293B] bg-gradient-to-r from-[#B8D2FC] to-[#93C5FD] rounded-lg sm:rounded-xl md:rounded-2xl w-full sm:w-fit h-fit shadow-md border border-[#60A5FA]/30 font-semibold transform transition-transform hover:scale-105 text-center">
+            <p className="w-fit py-2 sm:py-3 md:py-4 px-4 sm:px-5 md:px-6 lg:px-8 text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl 2xl:text-3xl text-[#1E293B] bg-gradient-to-r from-[#B8D2FC] to-[#93C5FD] rounded-lg sm:rounded-xl md:rounded-2xl  sm:w-fit h-fit shadow-md border border-[#60A5FA]/30 font-semibold transform transition-transform hover:scale-105 text-center">
               Convenient
             </p>
           </div>
@@ -74,7 +74,7 @@ function Home() {
 
         {/* Practice Areas */}
         <div className="bg-[#1E293B]/30 rounded-lg sm:rounded-xl md:rounded-2xl p-3 sm:p-4 md:p-6 lg:p-8 border border-[#334155]/50 backdrop-blur-sm max-w-full overflow-hidden">
-          <div className="flex flex-col sm:flex-row text-white gap-2 sm:gap-4 md:gap-6">
+          <div className="flex  sm:flex-row text-white gap-2 sm:gap-4 md:gap-6">
             <div className="py-2 px-1 font-bold text-[#B8D2FC] text-base sm:text-lg md:text-xl lg:text-2xl text-center sm:text-left whitespace-nowrap">
               Consult On |
             </div>

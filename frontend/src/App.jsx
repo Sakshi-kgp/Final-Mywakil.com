@@ -13,6 +13,9 @@ import LawyersList from './components/LawyersList';
 import Box1 from './components/box/Box1'
 import Consultation from './components/box/Consultation';
 import AskALawyer from './components/box/AskALawyer';
+import KnowYourRight from './components/box/KnowYourRight';
+import LawyerRegistrationForm from './components/box/LawyerRegistrationForm';
+import BackToTopButton from './components/BackToTopButton';
 export const backendUrl="http://localhost:4000"
 
 export default function App() {
@@ -35,9 +38,12 @@ export default function App() {
     <Route path="/lawyers" element={<LawyersList />} />
     <Route path="/consultation" element={<Consultation />} />
      <Route path="/asklawyer" element={<AskALawyer />} />
+     <Route path="/rights" element={<KnowYourRight />} />
+      <Route path="/iamlawyer" element={<LawyerRegistrationForm />} />
 </Routes>
 
 <Footer/>
+ <BackToTopButton />
  </>
    
     
