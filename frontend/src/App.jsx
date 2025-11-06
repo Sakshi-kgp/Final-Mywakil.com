@@ -16,8 +16,11 @@ import AskALawyer from './components/box/AskALawyer';
 import KnowYourRight from './components/box/KnowYourRight';
 import LawyerRegistrationForm from './components/box/LawyerRegistrationForm';
 import BackToTopButton from './components/BackToTopButton';
+import Document from './components/box/Document';
 export const backendUrl="http://localhost:4000"
-
+import LawyerList from './components/pages/LawyerList';
+import LawyerProfile from './components/pages/LawyerProfile';
+import BookingSuccess from './components/pages/BookingSuccess';
 export default function App() {
   const [token,setToken]=useState(localStorage.getItem('token'|| ''))
   useEffect(()=>{
@@ -26,6 +29,9 @@ export default function App() {
   return (
 <>
 <ToastContainer/>
+
+
+
 <header>
   <Nav/>
 </header>
@@ -40,10 +46,17 @@ export default function App() {
      <Route path="/asklawyer" element={<AskALawyer />} />
      <Route path="/rights" element={<KnowYourRight />} />
       <Route path="/iamlawyer" element={<LawyerRegistrationForm />} />
+     <Route path="/document" element={<Document />} />  
+
+     <Route path="/lawyers/:caseType" element={<LawyerList />} />
+        <Route path="/lawyer/:id" element={<LawyerProfile />} />
+        <Route path="/booking-success" element={<BookingSuccess />} />
 </Routes>
 
 <Footer/>
  <BackToTopButton />
+
+ 
  </>
    
     

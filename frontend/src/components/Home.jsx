@@ -1,39 +1,4 @@
-// import React from 'react'
 
-// import Box1 from './box/Box1'
-// function Home() {
-//   return (
-//     <> 
-//     <div className=' p-2 flex flex-col bg-[#080c13]'>
-//      <div>
-//       <h1 className=' text-2xl font-weight: 600 text-[#FFFAFA] md:text-5xl md:font-weight: 1000'>Most trusted affordable platform for </h1> <span className='text-[#2563EB] md:text-5xl text-2xl font-weight: 600'>legal purposes</span> 
-//       </div>
-//       <div>
-//  <p className='text-xl font-weight: 400 bg-[#B8D2FC] text-[#1E293B] md:text-4xl box-border flex  align-middle w-fit h-fit rounded-[14px] p-1 md:mt-4'> First urgent consultation at just  ₹ 99/-</p>
-//       </div>
-//      <div className=' text-xl flex flex-row justify-stretch md:text-3xl md:mt-4'>
-//       <p className='p-2 text-[#1E293B] bg-[#B8D2FC] rounded-[8px] w-fit h-fit m-2'>Affordable</p>
-//       <p className='p-2 text-[#1E293B] bg-[#B8D2FC] rounded-[8px] w-fit h-fit m-2'>Trusted</p>
-//       <p className='p-2 text-[#1E293B] bg-[#B8D2FC] rounded-[8px] w-fit h-fit m-2'>Convenient</p>
-//      </div>
-//     <div className='flex flex-col md:flex-row text-white'>
-//       <div className='p-1'>Consult On |</div>
-//       <div className='flex flex-row'>
-//       <p className='p-1'>Divorse</p>
-//       <p className='p-1'>Criminal</p>
-//       <p className='p-1'>Civil</p>
-//       <p className='p-1'>Consumer Protection</p>
-//       </div>
-      
-//     </div>
-
-//      </div>
-//      <Box1/>
-//      </>
-//   )
-// }
-
-// export default Home
 
 import React from 'react';
 import Box1 from './box/Box1';

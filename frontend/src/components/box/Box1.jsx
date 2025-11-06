@@ -29,7 +29,7 @@ function Box1() {
 
       <div className="flex-1 bg-[#B8D2FC] p-6 rounded-2xl shadow-md max-w-sm min-h-[300px] flex flex-col justify-between transform transition-transform hover:scale-105 duration-300">
         <div>
-          <img className="w-10 h-10 mb-3" src="video-camera.png" alt="Document icon" />
+          <img className="w-10 h-10 mb-3" src="convert.png" alt="Document icon" />
           <h1 className="text-2xl font-semibold text-gray-900 mb-1">Document Generation</h1>
           <p className="text-gray-800 mb-4">
             <b>Need legal documents?</b><br />
@@ -37,16 +37,22 @@ function Box1() {
           </p>
         </div>
         <div className="flex flex-col sm:flex-row gap-3 w-full">
+
+          <Link to="/document" className="w-full sm:w-auto">
+            <button className="w-full sm:w-auto bg-blue-700 hover:bg-blue-800 text-white font-medium py-2 px-5 rounded-md shadow transition duration-200">
+              Generate documents
+            </button>
+          </Link>
           {/* you can place similar buttons or leave empty */}
         </div>
       </div>
        <div className="flex-1 bg-[#B8D2FC] p-6 rounded-2xl shadow-md max-w-sm min-h-[300px] flex flex-col justify-between transform transition-transform hover:scale-105 duration-300">
         <div>
-          <img className="w-10 h-10 mb-3" src="video-camera.png" alt="Document icon" />
-          <h1 className="text-2xl font-semibold text-gray-900 mb-1">Document Generation</h1>
+          {/* <img className="w-10 h-10 mb-3" src="video-camera.png" alt="Document icon" /> */}
+          <h1 className="text-2xl font-semibold text-gray-900 mb-1">Previous Services</h1>
           <p className="text-gray-800 mb-4">
-            <b>Need legal documents?</b><br />
-            Start now to get your legal paperwork done quickly.
+            <b></b><br />
+        Get all previous Services.
           </p>
         </div>
         <div className="flex flex-col sm:flex-row gap-3 w-full">
