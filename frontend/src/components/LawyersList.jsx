@@ -18,6 +18,20 @@ export default function LawyersList() {
       experience: 8,
       email: 'jane.smith@example.com',
     },
+     {
+      id: 3,
+      name: ' Kumar Abhishek',
+      specialization: 'Devorce Law',
+      experience: 11,
+      email: 'Kumar Abhishek@example.com',
+    },
+    {
+      id: 4,
+      name: 'Ajay patel',
+      specialization: 'Corporate Law',
+      experience: 15,
+      email: 'Ajay patel.smith@example.com',
+    },
   ]);
 
   return (
